@@ -1,10 +1,12 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Scarlette S. Mancawan | Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
 <style>
 :root{color-scheme:light}
 *{box-sizing:border-box}
@@ -41,19 +43,62 @@ footer{text-align:center;padding:1.5rem;background:#ffe4ee}
 .dark header{background:linear-gradient(#24191f,#38301f)}
 .dark .band{background:#38301f}
 .dark .band .grid>div{background:#24191f;border-color:#6b3f52}
+
+/* Music Corner */
+#music{text-align:center}
+.music-card{
+  max-width:550px;
+  margin:auto;
+  padding:1.5rem;
+  background:#ffeef4;
+  border:2px solid #ffd1e1;
+  border-radius:28px;
+  box-shadow:0 8px 25px rgba(168,56,95,.08);
+}
+.music-card p{margin-bottom:1rem}
+.music-card iframe{
+  display:block;
+  width:100%;
+  height:352px;
+  border:0;
+  border-radius:12px;
+}
+.dark .music-card{
+  background:#452a37;
+  border-color:#6b3f52;
+}
+@media(max-width:600px){
+  .music-card{padding:1rem}
+  .music-card iframe{height:352px}
+}
 </style>
 </head>
-<body>
-<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button id="mode" type="button">Dark mode</button></nav>
 
-<header><div>
-<div class="photo"><img src="profile.jpg" alt="Portrait of Scarlette Mancawan" onerror="this.remove()"></div>
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#music">Music</a>
+<a href="#contact">Contact</a>
+<button id="mode" type="button">Dark mode</button>
+</nav>
+
+<header>
+<div>
+<div class="photo">
+<img src="profile.jpg" alt="Portrait of Scarlette Mancawan" onerror="this.remove()">
+</div>
 <div class="intro">
 <h1>Scarlette Sangcay Mancawan</h1>
 <p>4th year BS Information Technology student at Northern Bukidnon State College, interested in cybersecurity, UI/UX design and web development.</p>
 <p><a href="#projects">See my project</a> &nbsp; <a href="#contact">Contact me</a></p>
 </div>
-</div></header>
+</div>
+</header>
 
 <section id="about">
 <h2>About me</h2>
@@ -62,30 +107,53 @@ footer{text-align:center;padding:1.5rem;background:#ffe4ee}
 <blockquote>“Don’t be afraid, for I am with you. Don’t be discouraged, for I am your God. I will strengthen you and help you. I will hold you up with my victorious right hand.”<br>Isaiah 41:10 (NLT)</blockquote>
 </section>
 
-<div class="band"><section id="education">
+<div class="band">
+<section id="education">
 <h2>Education</h2>
 <div class="grid">
 <div><h3>College</h3>Northern Bukidnon State College<br>BS Information Technology, 4th year<br>2026</div>
 <div><h3>High school</h3>Manolo Fortich National High School<br>2022–2023</div>
 <div><h3>Elementary</h3>Central Elementary School<br>2015–2016</div>
 </div>
-</section></div>
+</section>
+</div>
 
 <section id="skills">
 <h2>Skills</h2>
 <div class="grid">
-<div><h3>Microsoft Office</h3>Word: document creation and formatting<br>Excel: basic spreadsheets, data encoding and organization<br>PowerPoint: designing presentations</div>
-<div><h3>Basic IT</h3>Computer operations and software use<br>Presentation design<br>Document organizing, editing and formatting</div>
-<div><h3>Currently learning</h3>Cybersecurity: protecting data and information<br>UI/UX design: user-friendly, attractive interfaces<br>Web development: structure, design and function</div>
+<div>
+<h3>Microsoft Office</h3>
+Word: document creation and formatting<br>
+Excel: basic spreadsheets, data encoding and organization<br>
+PowerPoint: designing presentations
+</div>
+<div>
+<h3>Basic IT</h3>
+Computer operations and software use<br>
+Presentation design<br>
+Document organizing, editing and formatting
+</div>
+<div>
+<h3>Currently learning</h3>
+Cybersecurity: protecting data and information<br>
+UI/UX design: user-friendly, attractive interfaces<br>
+Web development: structure, design and function
+</div>
 </div>
 </section>
 
-<div class="band"><section id="projects">
+<div class="band">
+<section id="projects">
 <h2>Project</h2>
 <div class="grid">
-<div><a href="project.jpg"><img src="project.jpg" alt="EarlyLearn Hub screenshot" onerror="this.remove()"></a><h3>EarlyLearn Hub</h3>I designed and developed this system, including its user interface and features. I used AI tools to help with coding, understanding system functions and fixing errors.</div>
+<div>
+<a href="project.jpg"><img src="project.jpg" alt="EarlyLearn Hub screenshot" onerror="this.remove()"></a>
+<h3>EarlyLearn Hub</h3>
+I designed and developed this system, including its user interface and features. I used AI tools to help with coding, understanding system functions and fixing errors.
 </div>
-</section></div>
+</div>
+</section>
+</div>
 
 <section id="certificates">
 <h2>Certificates</h2>
@@ -98,26 +166,63 @@ footer{text-align:center;padding:1.5rem;background:#ffe4ee}
 </div>
 </section>
 
-<div class="band"><section id="experience">
+<!-- NEW MUSIC SECTION -->
+<div class="band">
+<section id="music">
+<h2>My Music Corner ♡</h2>
+<div class="music-card">
+<h3>A song I love</h3>
+<p>Sometimes, music says what words cannot. ♡</p>
+
+<iframe
+src="https://open.spotify.com/embed/track/2dono2Koz7DEvGwxUsmMLq?utm_source=generator"
+width="100%"
+height="352"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+</div>
+</section>
+</div>
+
+<div class="band">
+<section id="experience">
 <h2>Experience</h2>
 <h3>Work immersion</h3>
 <p>Manolo Police Station, 2022–2023</p>
-</section></div>
+</section>
+</div>
 
 <section id="contact">
 <h2>Contact me</h2>
 <p>Email: <a href="mailto:mancawanscarlette36@gmail.com">mancawanscarlette36@gmail.com</a><br>
 Phone: <a href="tel:+639975187751">0997 518 7751</a></p>
-<p><a href="https://github.com/Scarlette-byte">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/scarlette-mancawan-857028457/">LinkedIn</a> &nbsp; <a href="https://www.facebook.com/scarlett.mancawan">Facebook</a> &nbsp; <a href="https://www.instagram.com/exclsv_rr/">Instagram</a></p>
+<p>
+<a href="https://github.com/Scarlette-byte">GitHub</a> &nbsp;
+<a href="https://www.linkedin.com/in/scarlette-mancawan-857028457/">LinkedIn</a> &nbsp;
+<a href="https://www.facebook.com/scarlett.mancawan">Facebook</a> &nbsp;
+<a href="https://www.instagram.com/exclsv_rr/">Instagram</a>
+</p>
 </section>
 
 <footer>© 2026 Scarlette S. Mancawan</footer>
+
 <script>
 const root=document.documentElement,btn=document.getElementById('mode');
-function setMode(d){root.classList.toggle('dark',d);btn.textContent=d?'Light mode':'Dark mode'}
-let saved;try{saved=localStorage.getItem('mode')}catch(e){}
+function setMode(d){
+root.classList.toggle('dark',d);
+btn.textContent=d?'Light mode':'Dark mode';
+}
+let saved;
+try{saved=localStorage.getItem('mode')}catch(e){}
 setMode(saved==='dark');
-btn.onclick=()=>{const d=!root.classList.contains('dark');setMode(d);try{localStorage.setItem('mode',d?'dark':'light')}catch(e){}};
+btn.onclick=()=>{
+const d=!root.classList.contains('dark');
+setMode(d);
+try{localStorage.setItem('mode',d?'dark':'light')}catch(e){}
+};
 </script>
+
 </body>
 </html>
