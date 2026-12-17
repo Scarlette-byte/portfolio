@@ -32,10 +32,19 @@ blockquote{margin:1.5rem 0 0;padding:1.5rem;border-radius:28px;background:#fff8d
 .grid a img{object-fit:contain}
 #experience,#contact{text-align:center}
 footer{text-align:center;padding:1.5rem;background:#ffe4ee}
+.photo img{object-position:top}
+#mode{border:2px solid #ffd1e1;background:#fff8d6;color:#a8385f;font:700 1rem Nunito,sans-serif;padding:.3rem .9rem;border-radius:99px;cursor:pointer}
+.dark{color-scheme:dark}
+.dark body{background:#24191f;color:#fdeef4}
+.dark h1,.dark h2,.dark a,.dark #mode{color:#ffadc9}
+.dark nav a,.dark #mode,.dark footer,.dark .grid>div,.dark blockquote{background:#452a37}
+.dark header{background:linear-gradient(#24191f,#38301f)}
+.dark .band{background:#38301f}
+.dark .band .grid>div{background:#24191f;border-color:#6b3f52}
 </style>
 </head>
 <body>
-<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button id="mode" type="button">Dark mode</button></nav>
 
 <header><div>
 <div class="photo"><img src="profile.jpg" alt="Portrait of Scarlette Mancawan" onerror="this.remove()"></div>
@@ -103,5 +112,12 @@ Phone: <a href="tel:+639975187751">0997 518 7751</a></p>
 </section>
 
 <footer>© 2026 Scarlette S. Mancawan</footer>
+<script>
+const root=document.documentElement,btn=document.getElementById('mode');
+function setMode(d){root.classList.toggle('dark',d);btn.textContent=d?'Light mode':'Dark mode'}
+let saved;try{saved=localStorage.getItem('mode')}catch(e){}
+setMode(saved==='dark');
+btn.onclick=()=>{const d=!root.classList.contains('dark');setMode(d);try{localStorage.setItem('mode',d?'dark':'light')}catch(e){}};
+</script>
 </body>
 </html>
