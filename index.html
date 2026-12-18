@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,6 +43,20 @@ footer{text-align:center;padding:1.5rem;background:#ffe4ee}
 .dark .band{background:#38301f}
 .dark .band .grid>div{background:#24191f;border-color:#6b3f52}
 
+/* Gallery */
+.gallery-wrap{background:#ffeef4}
+#gallery{text-align:center}
+.polaroids{columns:240px;column-gap:1.5rem;margin-top:1.5rem}
+.polaroids figure{break-inside:avoid;margin:0 0 1.75rem;background:#fff;padding:.7rem .7rem 1rem;border-radius:6px;box-shadow:0 6px 18px rgba(168,56,95,.18);transform:rotate(-2deg);transition:transform .2s}
+.polaroids figure:nth-child(even){transform:rotate(2deg)}
+.polaroids figure:nth-child(3n){transform:rotate(-1deg)}
+.polaroids figure:hover{transform:rotate(0) scale(1.03)}
+.polaroids img{width:100%;height:auto;border-radius:3px}
+.polaroids figcaption{font-family:Fraunces,serif;color:#a8385f;margin-top:.7rem;font-size:.95rem;line-height:1.35}
+.dark .gallery-wrap{background:#38242f}
+.dark .polaroids figure{background:#452a37}
+.dark .polaroids figcaption{color:#ffadc9}
+
 /* Music Corner */
 #music{text-align:center}
 .music-card{
@@ -82,6 +95,7 @@ footer{text-align:center;padding:1.5rem;background:#ffe4ee}
 <a href="#skills">Skills</a>
 <a href="#projects">Projects</a>
 <a href="#certificates">Certificates</a>
+<a href="#gallery">Gallery</a>
 <a href="#music">Music</a>
 <a href="#contact">Contact</a>
 <button id="mode" type="button">Dark mode</button>
@@ -166,7 +180,21 @@ I designed and developed this system, including its user interface and features.
 </div>
 </section>
 
-<!-- NEW MUSIC SECTION -->
+<!-- GALLERY SECTION -->
+<div class="gallery-wrap">
+<section id="gallery">
+<h2>My Gallery</h2>
+<div class="polaroids">
+<figure><img src="gallery1.jpg" alt="Scarlette enjoying the pool at Cloudscape" loading="lazy"><figcaption>Having fun with the water at Cloudscape, Kibalabag, Bukidnon</figcaption></figure>
+<figure><img src="gallery2.jpg" alt="Scarlette with her classmates" loading="lazy"><figcaption>Enjoying our journey as a student</figcaption></figure>
+<figure><img src="gallery3.jpg" alt="Folk dance group" loading="lazy"><figcaption>ICS representative for folk dance</figcaption></figure>
+<figure><img src="gallery4.jpg" alt="Friends at Forest Luge, Dahilayan" loading="lazy"><figcaption>With my OG friends exploring and enjoying the beauty of Dahilayan</figcaption></figure>
+<figure><img src="gallery5.jpg" alt="Church friends" loading="lazy"><figcaption>My church friends</figcaption></figure>
+</div>
+</section>
+</div>
+
+<!-- MUSIC SECTION -->
 <div class="band">
 <section id="music">
 <h2>My Music Corner ♡</h2>
